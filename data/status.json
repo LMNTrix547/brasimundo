@@ -5,98 +5,98 @@
  },
  "selic_meta": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
-  "last_data": "2026-11-28",
+  "run_at": "2026-11-30T08:43:23Z",
+  "last_data": "2026-11-30",
   "age_days": 0,
   "history_backfill": "skipped"
  },
  "ipca_12m": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-10-01",
-  "age_days": 58,
+  "age_days": 60,
   "history_backfill": "skipped"
  },
  "ptax_usd": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-11-27",
-  "age_days": 1,
+  "age_days": 3,
   "history_backfill": "skipped"
  },
  "ptax_eur": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-11-27",
-  "age_days": 1,
+  "age_days": 3,
   "history_backfill": "skipped"
  },
  "desemprego": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-10-01",
-  "age_days": 58,
+  "age_days": 60,
   "history_backfill": "skipped"
  },
  "divida_bruta": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-09-01",
-  "age_days": 88,
+  "age_days": 90,
   "history_backfill": "skipped"
  },
  "focus_ipca_2026": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-11-19",
-  "age_days": 9,
+  "age_days": 11,
   "history_backfill": "skipped"
  },
  "balanca_comercial": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "last_data": "2026-10-01",
-  "age_days": 58,
+  "age_days": 60,
   "history_backfill": "skipped"
  },
  "estados_desemprego": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "states": 27
  },
  "salarios_uf": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "states": 27
  },
  "indice_pressao": {
   "derived": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "months": 24
  },
  "focus_tabela": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "rows": 9,
   "errors": []
  },
  "credito": {
   "live_fetch": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "series": 6,
   "errors": []
  },
  "indice_credito": {
   "derived": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "months": 98
  },
  "lab_archive": {
   "derived": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "added": {
    "BMPI": 0,
-   "CCI": 1
+   "CCI": 0
   },
   "conflicts": {},
   "verified": {
@@ -107,7 +107,7 @@
  },
  "quality": {
   "derived": "success",
-  "run_at": "2026-11-28T03:24:20Z",
+  "run_at": "2026-11-30T08:43:23Z",
   "datasets": 11
  }
 }
