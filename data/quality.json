@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-30T08:43:23Z",
+ "generated_at": "2026-12-01T10:02:48Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 756,
+   "observations": 757,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-11-30",
+   "last_observation": "2026-12-01",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -37,9 +37,9 @@
    "name": "PTAX dólar, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 519,
+   "observations": 520,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-11-27",
+   "last_observation": "2026-11-30",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -53,9 +53,9 @@
    "name": "PTAX euro, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 519,
+   "observations": 520,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-11-27",
+   "last_observation": "2026-11-30",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -85,9 +85,9 @@
    "name": "Dívida bruta do governo geral (SGS 13762)",
    "unit": "% do PIB",
    "frequency": "mensal",
-   "observations": 24,
+   "observations": 25,
    "first_observation": "2024-10-01",
-   "last_observation": "2026-09-01",
+   "last_observation": "2026-10-01",
    "missing_months": 0,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -101,9 +101,9 @@
    "name": "Focus: IPCA 2026, mediana",
    "unit": "%",
    "frequency": "semanal",
-   "observations": 256,
+   "observations": 257,
    "first_observation": "2025-01-02",
-   "last_observation": "2026-11-19",
+   "last_observation": "2026-11-27",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -132,17 +132,17 @@
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-11-30T08:43:23Z"
+   "run_at": "2026-12-01T10:02:48Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-11-30T08:43:23Z"
+   "run_at": "2026-12-01T10:02:48Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-11-30T08:43:23Z"
+   "run_at": "2026-12-01T10:02:48Z"
   }
  }
 }

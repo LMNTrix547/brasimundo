@@ -2,7 +2,7 @@
  "name": "Índice de pressão macroeconômica",
  "base_month": "2024-10",
  "base_value": 100,
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "components": [
   {
    "key": "selic_meta",
@@ -16,28 +16,28 @@
    "label": "IPCA 12 meses",
    "weight": 0.2,
    "base": 4.76,
-   "latest": 4.58
+   "latest": 4.63
   },
   {
    "key": "desemprego",
    "label": "Desemprego",
    "weight": 0.2,
    "base": 6.2,
-   "latest": 5.2
+   "latest": 5.1
   },
   {
    "key": "divida_bruta",
    "label": "Dívida bruta",
    "weight": 0.2,
    "base": 77.38,
-   "latest": 82.93
+   "latest": 83.7
   },
   {
    "key": "ptax_usd",
    "label": "Dólar (PTAX)",
    "weight": 0.2,
    "base": 5.7779,
-   "latest": 5.1809
+   "latest": 5.4212
   }
  ],
  "series": [
@@ -136,10 +136,14 @@
   {
    "month": "2026-09",
    "value": 100.97
+  },
+  {
+   "month": "2026-10",
+   "value": 101.89
   }
  ],
- "months": 24,
- "retrieved_at": "2026-11-30T08:43:23Z",
+ "months": 25,
+ "retrieved_at": "2026-12-01T10:02:48Z",
  "source": "Derivado de séries oficiais (Banco Central do Brasil e IBGE)",
  "license": "Dados abertos (Banco Central do Brasil)",
  "verification_level": "N5 (derivado)"
