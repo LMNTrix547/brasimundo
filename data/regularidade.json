@@ -1,0 +1,12 @@
+{
+ "status": "aguardando configuração",
+ "message": "Falta confirmar o endereço do arquivo mensal de atrasos e cancelamentos da ANAC, as colunas e a janela de pontualidade vigente. Até lá, nenhum percentual é publicado.",
+ "retrieved_at": "2026-12-04T06:25:43Z",
+ "min_flights": 100,
+ "definition_status": "a confirmar",
+ "rejected": [],
+ "rejected_count": 0,
+ "source": "ANAC, percentuais de atrasos e cancelamentos (Resolução nº 218/2012)",
+ "license": "a confirmar nos termos de dados abertos da ANAC",
+ "error": null
+}

@@ -1,0 +1,15 @@
+{
+ "status": "aguardando configuração",
+ "message": "Falta confirmar o endereço do arquivo mensal da ANAC e as colunas do cabeçalho. Até lá, nenhuma tarifa é publicada.",
+ "retrieved_at": "2026-12-04T06:25:43Z",
+ "skipped_rows": 0,
+ "source": "ANAC, tarifas aéreas domésticas comercializadas (registro mensal)",
+ "license": "a confirmar nos termos de dados abertos da ANAC",
+ "method": "média ponderada pelos assentos vendidos; percentis ponderados; faixas de preço por participação de assentos",
+ "limits": [
+  "data de venda, não de voo",
+  "sem taxas de embarque nem serviços extras",
+  "média de bilhetes, não de ofertas"
+ ],
+ "error": null
+}
