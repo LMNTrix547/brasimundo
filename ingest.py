@@ -657,6 +657,205 @@ def archive_indices(stamp):
     out["verify"] = checks
     return out
 
+# ---- Air fares by route (ANAC monthly records) ------------------------------------------------------
+# ANAC publishes, each month, the domestic fares sold: sale month, origin airport, destination airport, airline,
+# fare value and seats sold. The file address and the exact column names have NOT been confirmed yet, so the
+# fetch is off (VOOS_DOWNLOAD_URL = None) and the job records what is missing. The aggregation below is ready
+# and tested; it runs as soon as the address and the header row are confirmed.
+VOOS_DOWNLOAD_URL = None                      # to confirm: address of the monthly ANAC file
+VOOS_COLUMNS = {"mes": "mes", "origem": "origem", "destino": "destino", "empresa": "empresa",
+                "tarifa": "tarifa", "assentos": "assentos"}   # assumed names; confirm on the first file
+VOOS_MIN_SEATS = 100                          # a route-month with fewer seats is not published
+VOOS_BANDS = [("ate_500", 500), ("ate_1000", 1000), ("ate_1500", 1500)]  # upper limits in R$
+
+def weighted_quantile(pairs, q):
+    """pairs: [(fare, seats)]. Returns the fare at which q of the seats are at or below."""
+    pairs = sorted(pairs)
+    total = sum(w for _, w in pairs)
+    if total <= 0: return None
+    acc = 0.0
+    for fare, w in pairs:
+        acc += w
+        if acc / total >= q: return fare
+    return pairs[-1][0]
+
+def aggregate_route_month(pairs):
+    """Seat-weighted statistics for one route-month. pairs: [(fare, seats)], fares in R$ per trip."""
+    seats = sum(w for _, w in pairs)
+    if seats < VOOS_MIN_SEATS:
+        return {"assentos": int(seats), "suprimido": True}
+    mean = sum(f * w for f, w in pairs) / seats
+    out = {"assentos": int(seats), "suprimido": False, "tarifa_media": round(mean, 2),
+           "p10": round(weighted_quantile(pairs, 0.10), 2), "p50": round(weighted_quantile(pairs, 0.50), 2),
+           "p90": round(weighted_quantile(pairs, 0.90), 2)}
+    upper_prev = 0.0
+    total_share = 0.0
+    for name, upper in VOOS_BANDS:
+        share = sum(w for f, w in pairs if upper_prev < f <= upper) / seats
+        out[name] = round(share, 4); total_share += share
+        upper_prev = upper
+    out["acima_1500"] = round(1 - total_share, 4)
+    return out
+
+class NationalAccumulator:
+    """Pools every fare sold in each month, to draw the national trend. Percentiles come from R$ 10 price bins,
+    so they are approximate and are labelled as such. Months under the seat floor are suppressed, never filled."""
+    BIN = 10
+
+    def __init__(self):
+        self.months = {}
+
+    def add(self, mes, fare, seats):
+        m = self.months.setdefault(mes, {"seats": 0.0, "sum": 0.0, "bins": {},
+                                         "bands": {"ate_500": 0.0, "ate_1000": 0.0, "ate_1500": 0.0, "acima_1500": 0.0}})
+        m["seats"] += seats
+        m["sum"] += fare * seats
+        b = int(fare // self.BIN)
+        m["bins"][b] = m["bins"].get(b, 0.0) + seats
+        if fare <= 500: m["bands"]["ate_500"] += seats
+        elif fare <= 1000: m["bands"]["ate_1000"] += seats
+        elif fare <= 1500: m["bands"]["ate_1500"] += seats
+        else: m["bands"]["acima_1500"] += seats
+
+    @staticmethod
+    def _approx_quantile(bins, total, q):
+        target, acc = q * total, 0.0
+        for b in sorted(bins):
+            w = bins[b]
+            if acc + w >= target:
+                frac = (target - acc) / w if w > 0 else 0.5
+                return round((b + frac) * NationalAccumulator.BIN, 2)
+            acc += w
+        return round((max(bins) + 1) * NationalAccumulator.BIN, 2)
+
+    def stats(self, mes):
+        m = self.months[mes]
+        if m["seats"] < VOOS_MIN_SEATS:
+            return {"bilhetes": int(m["seats"]), "suprimido": True}
+        n = m["seats"]
+        out = {"bilhetes": int(n), "suprimido": False, "tarifa_media": round(m["sum"] / n, 2),
+               "p10": self._approx_quantile(m["bins"], n, 0.10),
+               "p50": self._approx_quantile(m["bins"], n, 0.50),
+               "p90": self._approx_quantile(m["bins"], n, 0.90)}
+        for k, v in m["bands"].items():
+            out[k] = round(v / n, 4)
+        return out
+
+def write_nacional(stamp, acc):
+    """Writes data/voos/nacional_mensal.csv: one row per month, national average and typical range."""
+    d = os.path.join(OUT, "voos"); os.makedirs(d, exist_ok=True)
+    cols = ["mes", "bilhetes", "suprimido", "tarifa_media", "p10", "p50", "p90", "ate_500", "ate_1000", "ate_1500", "acima_1500", "aproximado"]
+    with open(os.path.join(d, "nacional_mensal.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(cols)
+        for mes in sorted(acc.months):
+            st = acc.stats(mes)
+            w.writerow([mes] + [st.get(c, "") for c in cols[1:-1]] + [True])
+    return len(acc.months)
+
+def aggregate_anac_rows(rows, national=None):
+    """rows: iterable of dicts with the VOOS_COLUMNS names. Returns {(mes, origem, destino): stats}.
+    Rows with missing or non-numeric fields are counted and skipped, never filled in."""
+    groups, skipped = {}, 0
+    for r in rows:
+        try:
+            key = (r[VOOS_COLUMNS["mes"]], r[VOOS_COLUMNS["origem"]], r[VOOS_COLUMNS["destino"]])
+            fare = float(r[VOOS_COLUMNS["tarifa"]]); seats = float(r[VOOS_COLUMNS["assentos"]])
+        except (KeyError, TypeError, ValueError):
+            skipped += 1; continue
+        if not (fare > 0 and seats > 0):
+            skipped += 1; continue
+        groups.setdefault(key, []).append((fare, seats))
+        if national is not None:
+            national.add(key[0], fare, seats)
+    return {k: aggregate_route_month(v) for k, v in groups.items()}, skipped
+
+def write_voos(stamp, routes, skipped=0, error=None, national=None):
+    """Writes data/voos/rotas_mensal.csv, data/voos/nacional_mensal.csv and data/voos.json.
+    With no data, the files hold headers only and the status says what is missing."""
+    d = os.path.join(OUT, "voos"); os.makedirs(d, exist_ok=True)
+    write_nacional(stamp, national or NationalAccumulator())
+    cols = ["mes", "origem", "destino", "assentos", "suprimido", "tarifa_media", "p10", "p50", "p90",
+            "ate_500", "ate_1000", "ate_1500", "acima_1500"]
+    with open(os.path.join(d, "rotas_mensal.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(cols)
+        for (mes, o, dst), st in sorted(routes.items()):
+            w.writerow([mes, o, dst] + [st.get(c, "") for c in cols[3:]])
+    if routes:
+        status = "ok"
+        msg = f"{len(routes)} rotas-mês publicadas"
+    else:
+        status = "aguardando configuração"
+        msg = ("Falta confirmar o endereço do arquivo mensal da ANAC e as colunas do cabeçalho. "
+               "Até lá, nenhuma tarifa é publicada.")
+    json.dump({"status": status, "message": msg, "retrieved_at": stamp, "skipped_rows": skipped,
+               "source": "ANAC, tarifas aéreas domésticas comercializadas (registro mensal)",
+               "license": "a confirmar nos termos de dados abertos da ANAC",
+               "method": "média ponderada pelos assentos vendidos; percentis ponderados; faixas de preço por participação de assentos",
+               "limits": ["data de venda, não de voo", "sem taxas de embarque nem serviços extras", "média de bilhetes, não de ofertas"],
+               "error": error},
+              open(os.path.join(OUT, "voos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return status
+
+def fetch_voos(stamp):
+    if not VOOS_DOWNLOAD_URL:
+        return write_voos(stamp, {})
+    raise NotImplementedError("fetch of the ANAC file is enabled only after the address is confirmed")
+
+# ---- Regularity and punctuality (ANAC, Resolução 218/2012) -------------------------------------------
+# Monthly delay and cancellation percentages by company, from ANAC. The file address and column names are NOT
+# confirmed, so the fetch is off (REG_DOWNLOAD_URL = None). The rules below are ready and tested.
+# The punctual window is NOT confirmed (15 or 30 minutes, depending on the document); nothing here fixes it.
+REG_DOWNLOAD_URL = None                       # to confirm: address of the monthly ANAC file
+REG_MIN_FLIGHTS = 100                         # approved by the owner
+REG_BANDS = ["pontual", "atraso_15_30", "atraso_30_60", "atraso_60_120", "atraso_120_240", "atraso_240_mais", "cancelado"]
+REG_DEFINITION_STATUS = "a confirmar"
+
+def check_regularity_shares(record):
+    """Returns (ok, reason). A record whose shares do not sum to 100 is rejected, never repaired."""
+    vals = [record.get(k) for k in REG_BANDS]
+    if any(v is None or not isinstance(v, (int, float)) or v < 0 for v in vals):
+        return False, "participação ausente ou negativa"
+    total = sum(vals)
+    if abs(total - 100) > 0.5:
+        return False, f"participações somam {total:.1f}, não 100"
+    return True, ""
+
+def aggregate_company_regularity(rows):
+    """rows: [{company, mes, flights, <bands>}]. Returns (published, rejected). Small company-months are suppressed."""
+    published, rejected = [], []
+    for r in rows:
+        ok, reason = check_regularity_shares(r)
+        if not ok:
+            rejected.append({"company": r.get("company"), "mes": r.get("mes"), "reason": reason}); continue
+        if not (isinstance(r.get("flights"), (int, float)) and r["flights"] >= REG_MIN_FLIGHTS):
+            rejected.append({"company": r.get("company"), "mes": r.get("mes"), "reason": f"menos de {REG_MIN_FLIGHTS} voos"}); continue
+        published.append({k: r[k] for k in ["company", "mes", "flights"] + REG_BANDS})
+    return published, rejected
+
+def write_regularity(stamp, rows=None, error=None):
+    d = os.path.join(OUT, "regularidade"); os.makedirs(d, exist_ok=True)
+    published, rejected = aggregate_company_regularity(rows or [])
+    if published:
+        status, msg = "ok", f"{len(published)} companhias-mês publicadas"
+        with open(os.path.join(d, "companhias_mensal.csv"), "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["company", "mes", "flights"] + REG_BANDS)
+            w.writeheader(); w.writerows(published)
+    else:
+        status = "aguardando configuração"
+        msg = ("Falta confirmar o endereço do arquivo mensal de atrasos e cancelamentos da ANAC, as colunas e a janela de "
+               "pontualidade vigente. Até lá, nenhum percentual é publicado.")
+    json.dump({"status": status, "message": msg, "retrieved_at": stamp, "min_flights": REG_MIN_FLIGHTS,
+               "definition_status": REG_DEFINITION_STATUS, "rejected": rejected[:50], "rejected_count": len(rejected),
+               "source": "ANAC, percentuais de atrasos e cancelamentos (Resolução nº 218/2012)",
+               "license": "a confirmar nos termos de dados abertos da ANAC", "error": error},
+              open(os.path.join(OUT, "regularidade.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return status
+
+def fetch_regularity(stamp):
+    if not REG_DOWNLOAD_URL:
+        return write_regularity(stamp, [])
+    raise NotImplementedError("fetch of the ANAC monthly file is enabled only after the address is confirmed")
+
 def main():
     os.makedirs(f"{OUT}/history", exist_ok=True)
     latest = load(f"{OUT}/latest.json", {})
@@ -752,6 +951,18 @@ def main():
     except Exception as e:
         status["lab_archive"] = {"derived": "failed", "run_at": stamp, "error": str(e)[:300]}
     print("lab_archive", status["lab_archive"]["derived"])
+    try:
+        vstatus = fetch_voos(stamp)
+        status["voos_radar"] = {"live_fetch": "success" if vstatus == "ok" else "pending", "run_at": stamp, "status": vstatus}
+    except Exception as e:
+        status["voos_radar"] = {"live_fetch": "failed", "run_at": stamp, "error": str(e)[:300]}
+    print("voos_radar", status["voos_radar"]["live_fetch"])
+    try:
+        rstatus = fetch_regularity(stamp)
+        status["regularidade"] = {"live_fetch": "success" if rstatus == "ok" else "pending", "run_at": stamp, "status": rstatus}
+    except Exception as e:
+        status["regularidade"] = {"live_fetch": "failed", "run_at": stamp, "error": str(e)[:300]}
+    print("regularidade", status["regularidade"]["live_fetch"])
     try:
         status["quality"] = {"derived": "success", "run_at": stamp, "datasets": quality_report(stamp)}
     except Exception as e:
