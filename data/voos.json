@@ -1,7 +1,7 @@
 {
  "status": "aguardando configuração",
  "message": "Falta confirmar o endereço do arquivo mensal da ANAC e as colunas do cabeçalho. Até lá, nenhuma tarifa é publicada.",
- "retrieved_at": "2026-12-04T08:07:25Z",
+ "retrieved_at": "2026-12-04T10:43:44Z",
  "skipped_rows": 0,
  "source": "ANAC, tarifas aéreas domésticas comercializadas (registro mensal)",
  "license": "a confirmar nos termos de dados abertos da ANAC",
