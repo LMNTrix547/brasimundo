@@ -798,6 +798,13 @@ def write_voos(stamp, routes, skipped=0, error=None, national=None):
 
 def fetch_voos(stamp):
     if not VOOS_DOWNLOAD_URL:
+        # A summary committed to the repo (built from the monthly files) is kept, not overwritten.
+        try:
+            kept = json.load(open(os.path.join(OUT, "voos.json"), encoding="utf-8"))
+            if kept.get("status") == "ok" and os.path.exists(os.path.join(OUT, "voos", "nacional_mensal.csv")):
+                return "ok"
+        except (OSError, ValueError):
+            pass
         return write_voos(stamp, {})
     raise NotImplementedError("fetch of the ANAC file is enabled only after the address is confirmed")
 

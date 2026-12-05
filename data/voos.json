@@ -1,7 +1,7 @@
 {
- "status": "aguardando configuração",
- "message": "Falta confirmar o endereço do arquivo mensal da ANAC e as colunas do cabeçalho. Até lá, nenhuma tarifa é publicada.",
- "retrieved_at": "2026-12-05T02:57:51Z",
+ "status": "ok",
+ "message": "9477 rotas-mês publicadas (mínimo de 500 assentos vendidos no mês)",
+ "retrieved_at": "2026-12-05T12:11:34Z",
  "skipped_rows": 0,
  "source": "ANAC, tarifas aéreas domésticas comercializadas (registro mensal)",
  "license": "a confirmar nos termos de dados abertos da ANAC",
@@ -11,5 +11,849 @@
   "sem taxas de embarque nem serviços extras",
   "média de bilhetes, não de ofertas"
  ],
- "error": null
+ "error": null,
+ "cobertura": "Amostra: 6 companhias (ABJ, AZU, CQB, GLO, PTB, TAM). Cerca de um quarto dos assentos domésticos da estatística de tráfego da ANAC.",
+ "periodo": "2023-01 a 2026-10",
+ "meses_nacionais": 46,
+ "rotas_detalhadas_desde": "2025-11",
+ "valores": "nominais (sem correção pela inflação)",
+ "nucleo": [
+  "ABJ",
+  "AZU",
+  "GLO",
+  "TAM"
+ ],
+ "meses_nucleo": 46,
+ "arquivos": [
+  {
+   "arquivo": "2023.zip:202301.CSV",
+   "layout": "curto",
+   "linhas": 390216,
+   "ignoradas": 0,
+   "meses": [
+    "2023-01"
+   ],
+   "tarifa_min": 21.98,
+   "tarifa_max": 10958.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202302.CSV",
+   "layout": "curto",
+   "linhas": 342439,
+   "ignoradas": 0,
+   "meses": [
+    "2023-02"
+   ],
+   "tarifa_min": 49.89,
+   "tarifa_max": 13149.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202303.CSV",
+   "layout": "curto",
+   "linhas": 380501,
+   "ignoradas": 0,
+   "meses": [
+    "2023-03"
+   ],
+   "tarifa_min": 42.29,
+   "tarifa_max": 8547.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202304.CSV",
+   "layout": "curto",
+   "linhas": 390847,
+   "ignoradas": 0,
+   "meses": [
+    "2023-04"
+   ],
+   "tarifa_min": 42.0,
+   "tarifa_max": 8300.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202305.CSV",
+   "layout": "longo",
+   "linhas": 472632,
+   "ignoradas": 0,
+   "meses": [
+    "2023-05"
+   ],
+   "tarifa_min": 43.9,
+   "tarifa_max": 8400.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202306.CSV",
+   "layout": "longo",
+   "linhas": 421741,
+   "ignoradas": 0,
+   "meses": [
+    "2023-06"
+   ],
+   "tarifa_min": 41.52,
+   "tarifa_max": 6281.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202307.CSV",
+   "layout": "longo",
+   "linhas": 466328,
+   "ignoradas": 0,
+   "meses": [
+    "2023-07"
+   ],
+   "tarifa_min": 40.58,
+   "tarifa_max": 7299.71,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202308.CSV",
+   "layout": "curto",
+   "linhas": 517069,
+   "ignoradas": 0,
+   "meses": [
+    "2023-08"
+   ],
+   "tarifa_min": 43.98,
+   "tarifa_max": 7494.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202309.CSV",
+   "layout": "curto",
+   "linhas": 438738,
+   "ignoradas": 0,
+   "meses": [
+    "2023-09"
+   ],
+   "tarifa_min": 41.32,
+   "tarifa_max": 7307.77,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202310.CSV",
+   "layout": "curto",
+   "linhas": 460926,
+   "ignoradas": 0,
+   "meses": [
+    "2023-10"
+   ],
+   "tarifa_min": 44.44,
+   "tarifa_max": 7104.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202311.CSV",
+   "layout": "curto",
+   "linhas": 420919,
+   "ignoradas": 0,
+   "meses": [
+    "2023-11"
+   ],
+   "tarifa_min": 41.16,
+   "tarifa_max": 7047.19,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2023.zip:202312.CSV",
+   "layout": "curto",
+   "linhas": 436863,
+   "ignoradas": 0,
+   "meses": [
+    "2023-12"
+   ],
+   "tarifa_min": 47.0,
+   "tarifa_max": 5976.8,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202401.CSV",
+   "layout": "curto",
+   "linhas": 476180,
+   "ignoradas": 0,
+   "meses": [
+    "2024-01"
+   ],
+   "tarifa_min": 40.38,
+   "tarifa_max": 5797.8,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202402.CSV",
+   "layout": "curto",
+   "linhas": 477327,
+   "ignoradas": 0,
+   "meses": [
+    "2024-02"
+   ],
+   "tarifa_min": 2.05,
+   "tarifa_max": 6418.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202403.CSV",
+   "layout": "curto",
+   "linhas": 569184,
+   "ignoradas": 0,
+   "meses": [
+    "2024-03"
+   ],
+   "tarifa_min": 36.35,
+   "tarifa_max": 6123.73,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202404.CSV",
+   "layout": "curto",
+   "linhas": 617657,
+   "ignoradas": 0,
+   "meses": [
+    "2024-04"
+   ],
+   "tarifa_min": 44.85,
+   "tarifa_max": 6091.92,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202405.CSV",
+   "layout": "curto",
+   "linhas": 639314,
+   "ignoradas": 0,
+   "meses": [
+    "2024-05"
+   ],
+   "tarifa_min": 36.84,
+   "tarifa_max": 5901.8,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202406.CSV",
+   "layout": "longo",
+   "linhas": 660592,
+   "ignoradas": 0,
+   "meses": [
+    "2024-06"
+   ],
+   "tarifa_min": 39.88,
+   "tarifa_max": 6244.8,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202407.CSV",
+   "layout": "longo",
+   "linhas": 628890,
+   "ignoradas": 0,
+   "meses": [
+    "2024-07"
+   ],
+   "tarifa_min": 44.78,
+   "tarifa_max": 6251.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202408.CSV",
+   "layout": "longo",
+   "linhas": 800377,
+   "ignoradas": 0,
+   "meses": [
+    "2024-08"
+   ],
+   "tarifa_min": 41.23,
+   "tarifa_max": 4942.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202409.CSV",
+   "layout": "longo",
+   "linhas": 730783,
+   "ignoradas": 0,
+   "meses": [
+    "2024-09"
+   ],
+   "tarifa_min": 42.99,
+   "tarifa_max": 7018.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202410.CSV",
+   "layout": "curto",
+   "linhas": 785373,
+   "ignoradas": 0,
+   "meses": [
+    "2024-10"
+   ],
+   "tarifa_min": 43.0,
+   "tarifa_max": 7178.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202411.CSV",
+   "layout": "curto",
+   "linhas": 762006,
+   "ignoradas": 0,
+   "meses": [
+    "2024-11"
+   ],
+   "tarifa_min": 43.69,
+   "tarifa_max": 8829.04,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2024.zip:202412.CSV",
+   "layout": "curto",
+   "linhas": 569478,
+   "ignoradas": 0,
+   "meses": [
+    "2024-12"
+   ],
+   "tarifa_min": 42.41,
+   "tarifa_max": 6920.35,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202501.CSV",
+   "layout": "curto",
+   "linhas": 725702,
+   "ignoradas": 0,
+   "meses": [
+    "2025-01"
+   ],
+   "tarifa_min": 40.71,
+   "tarifa_max": 6598.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202502.CSV",
+   "layout": "curto",
+   "linhas": 714433,
+   "ignoradas": 0,
+   "meses": [
+    "2025-02"
+   ],
+   "tarifa_min": 49.28,
+   "tarifa_max": 6598.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202503.CSV",
+   "layout": "longo",
+   "linhas": 701901,
+   "ignoradas": 0,
+   "meses": [
+    "2025-03"
+   ],
+   "tarifa_min": 50.9,
+   "tarifa_max": 7098.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "PTB",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202504.CSV",
+   "layout": "longo",
+   "linhas": 786918,
+   "ignoradas": 0,
+   "meses": [
+    "2025-04"
+   ],
+   "tarifa_min": 50.89,
+   "tarifa_max": 6593.8,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202505.CSV",
+   "layout": "longo",
+   "linhas": 797080,
+   "ignoradas": 0,
+   "meses": [
+    "2025-05"
+   ],
+   "tarifa_min": 50.9,
+   "tarifa_max": 8183.43,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202506.CSV",
+   "layout": "longo",
+   "linhas": 663644,
+   "ignoradas": 0,
+   "meses": [
+    "2025-06"
+   ],
+   "tarifa_min": 43.26,
+   "tarifa_max": 7058.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202507.CSV",
+   "layout": "longo",
+   "linhas": 627891,
+   "ignoradas": 0,
+   "meses": [
+    "2025-07"
+   ],
+   "tarifa_min": 48.84,
+   "tarifa_max": 9953.13,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202508.CSV",
+   "layout": "longo",
+   "linhas": 633529,
+   "ignoradas": 0,
+   "meses": [
+    "2025-08"
+   ],
+   "tarifa_min": 41.94,
+   "tarifa_max": 7433.99,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202509.CSV",
+   "layout": "longo",
+   "linhas": 679123,
+   "ignoradas": 0,
+   "meses": [
+    "2025-09"
+   ],
+   "tarifa_min": 50.9,
+   "tarifa_max": 7058.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202510.CSV",
+   "layout": "longo",
+   "linhas": 813770,
+   "ignoradas": 0,
+   "meses": [
+    "2025-10"
+   ],
+   "tarifa_min": 50.9,
+   "tarifa_max": 7198.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202511.CSV",
+   "layout": "longo",
+   "linhas": 899749,
+   "ignoradas": 0,
+   "meses": [
+    "2025-11"
+   ],
+   "tarifa_min": 38.18,
+   "tarifa_max": 8012.31,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2025.zip:202512.CSV",
+   "layout": "longo",
+   "linhas": 668554,
+   "ignoradas": 0,
+   "meses": [
+    "2025-12"
+   ],
+   "tarifa_min": 48.9,
+   "tarifa_max": 7178.0,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202601.CSV",
+   "layout": "longo",
+   "linhas": 789440,
+   "ignoradas": 0,
+   "meses": [
+    "2026-01"
+   ],
+   "tarifa_min": 54.2,
+   "tarifa_max": 6989.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202602.CSV",
+   "layout": "longo",
+   "linhas": 636112,
+   "ignoradas": 0,
+   "meses": [
+    "2026-02"
+   ],
+   "tarifa_min": 63.99,
+   "tarifa_max": 4926.03,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202603.CSV",
+   "layout": "longo",
+   "linhas": 844261,
+   "ignoradas": 0,
+   "meses": [
+    "2026-03"
+   ],
+   "tarifa_min": 52.54,
+   "tarifa_max": 4981.08,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202604.CSV",
+   "layout": "longo",
+   "linhas": 819731,
+   "ignoradas": 0,
+   "meses": [
+    "2026-04"
+   ],
+   "tarifa_min": 67.14,
+   "tarifa_max": 4990.63,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202605 (1).CSV",
+   "layout": "longo",
+   "linhas": 868086,
+   "ignoradas": 0,
+   "meses": [
+    "2026-05"
+   ],
+   "tarifa_min": 51.13,
+   "tarifa_max": 6742.46,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202606.CSV",
+   "layout": "longo",
+   "linhas": 882935,
+   "ignoradas": 0,
+   "meses": [
+    "2026-06"
+   ],
+   "tarifa_min": 63.78,
+   "tarifa_max": 7094.38,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202607.CSV",
+   "layout": "longo",
+   "linhas": 863271,
+   "ignoradas": 0,
+   "meses": [
+    "2026-07"
+   ],
+   "tarifa_min": 64.15,
+   "tarifa_max": 6819.03,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202608.CSV",
+   "layout": "longo",
+   "linhas": 818120,
+   "ignoradas": 0,
+   "meses": [
+    "2026-08"
+   ],
+   "tarifa_min": 75.13,
+   "tarifa_max": 4977.48,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202609.CSV",
+   "layout": "longo",
+   "linhas": 892505,
+   "ignoradas": 0,
+   "meses": [
+    "2026-09"
+   ],
+   "tarifa_min": 58.69,
+   "tarifa_max": 6542.8,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  },
+  {
+   "arquivo": "2026.zip:202610.CSV",
+   "layout": "longo",
+   "linhas": 913638,
+   "ignoradas": 0,
+   "meses": [
+    "2026-10"
+   ],
+   "tarifa_min": 60.98,
+   "tarifa_max": 7381.9,
+   "companhias": [
+    "ABJ",
+    "AZU",
+    "CQB",
+    "GLO",
+    "TAM"
+   ]
+  }
+ ],
+ "rotas_minimo_assentos": 500
 }
