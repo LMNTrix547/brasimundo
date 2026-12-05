@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:57:51Z",
+ "generated_at": "2026-12-05T12:29:12Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
@@ -132,17 +132,17 @@
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-05T02:57:51Z"
+   "run_at": "2026-12-05T12:29:12Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-05T02:57:51Z"
+   "run_at": "2026-12-05T12:29:12Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-05T02:57:51Z"
+   "run_at": "2026-12-05T12:29:12Z"
   }
  }
 }
