@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T12:29:12Z",
+ "generated_at": "2026-12-08T07:11:16Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 761,
+   "observations": 762,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-05",
+   "last_observation": "2026-12-08",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -37,9 +37,9 @@
    "name": "PTAX dólar, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 523,
+   "observations": 524,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-04",
+   "last_observation": "2026-12-07",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -53,9 +53,9 @@
    "name": "PTAX euro, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 523,
+   "observations": 524,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-04",
+   "last_observation": "2026-12-07",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -101,9 +101,9 @@
    "name": "Focus: IPCA 2026, mediana",
    "unit": "%",
    "frequency": "semanal",
-   "observations": 257,
+   "observations": 258,
    "first_observation": "2025-01-02",
-   "last_observation": "2026-11-27",
+   "last_observation": "2026-12-04",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -132,17 +132,17 @@
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-05T12:29:12Z"
+   "run_at": "2026-12-08T07:11:16Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-05T12:29:12Z"
+   "run_at": "2026-12-08T07:11:16Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-05T12:29:12Z"
+   "run_at": "2026-12-08T07:11:16Z"
   }
  }
 }
