@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T07:11:16Z",
+ "generated_at": "2026-12-09T05:58:05Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 762,
+   "observations": 763,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-08",
+   "last_observation": "2026-12-09",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -37,9 +37,9 @@
    "name": "PTAX dólar, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 524,
+   "observations": 525,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-07",
+   "last_observation": "2026-12-08",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -53,9 +53,9 @@
    "name": "PTAX euro, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 524,
+   "observations": 525,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-07",
+   "last_observation": "2026-12-08",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -132,17 +132,17 @@
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-08T07:11:16Z"
+   "run_at": "2026-12-09T05:58:05Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-08T07:11:16Z"
+   "run_at": "2026-12-09T05:58:05Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-08T07:11:16Z"
+   "run_at": "2026-12-09T05:58:05Z"
   }
  }
 }

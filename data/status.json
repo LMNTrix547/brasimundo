@@ -5,95 +5,95 @@
  },
  "selic_meta": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
-  "last_data": "2026-12-08",
+  "run_at": "2026-12-09T05:58:05Z",
+  "last_data": "2026-12-09",
   "age_days": 0,
   "history_backfill": "skipped"
  },
  "ipca_12m": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "last_data": "2026-10-01",
-  "age_days": 68,
+  "age_days": 69,
   "history_backfill": "skipped"
  },
  "ptax_usd": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
-  "last_data": "2026-12-07",
+  "run_at": "2026-12-09T05:58:05Z",
+  "last_data": "2026-12-08",
   "age_days": 1,
   "history_backfill": "skipped"
  },
  "ptax_eur": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
-  "last_data": "2026-12-07",
+  "run_at": "2026-12-09T05:58:05Z",
+  "last_data": "2026-12-08",
   "age_days": 1,
   "history_backfill": "skipped"
  },
  "desemprego": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "last_data": "2026-10-01",
-  "age_days": 68,
+  "age_days": 69,
   "history_backfill": "skipped"
  },
  "divida_bruta": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "last_data": "2026-10-01",
-  "age_days": 68,
+  "age_days": 69,
   "history_backfill": "skipped"
  },
  "focus_ipca_2026": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "last_data": "2026-12-04",
-  "age_days": 4,
+  "age_days": 5,
   "history_backfill": "skipped"
  },
  "balanca_comercial": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "last_data": "2026-10-01",
-  "age_days": 68,
+  "age_days": 69,
   "history_backfill": "skipped"
  },
  "estados_desemprego": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "states": 27
  },
  "salarios_uf": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "states": 27
  },
  "indice_pressao": {
   "derived": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "months": 25
  },
  "focus_tabela": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "rows": 9,
   "errors": []
  },
  "credito": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "series": 6,
   "errors": []
  },
  "indice_credito": {
   "derived": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "months": 98
  },
  "lab_archive": {
   "derived": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "added": {
    "BMPI": 0,
    "CCI": 0
@@ -107,17 +107,17 @@
  },
  "voos_radar": {
   "live_fetch": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "status": "ok"
  },
  "regularidade": {
   "live_fetch": "pending",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "status": "aguardando configuração"
  },
  "quality": {
   "derived": "success",
-  "run_at": "2026-12-08T07:11:16Z",
+  "run_at": "2026-12-09T05:58:05Z",
   "datasets": 11
  }
 }
