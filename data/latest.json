@@ -9,7 +9,7 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "a cada decisão",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "ipca_12m": {
   "name": "IPCA 12 meses (SGS 13522, origem IBGE)",
@@ -21,7 +21,7 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "mensal",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "ptax_usd": {
   "name": "PTAX dólar, venda",
@@ -33,7 +33,7 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "diária",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "ptax_eur": {
   "name": "PTAX euro, venda",
@@ -45,7 +45,7 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "diária",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "divida_bruta": {
   "name": "Dívida bruta do governo geral (SGS 13762)",
@@ -57,7 +57,7 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "mensal",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "focus_ipca_2026": {
   "name": "Focus: IPCA 2026, mediana",
@@ -69,14 +69,14 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "semanal",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "desemprego": {
   "name": "Taxa de desocupação (PNAD Contínua, IBGE)",
   "value": 5.1,
   "unit": "%",
   "ref_date": "2026-10-01",
-  "retrieved_at": "2026-12-09T05:58:05Z",
+  "retrieved_at": "2026-12-10T09:51:19Z",
   "source": "Banco Central do Brasil",
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
@@ -93,6 +93,6 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "mensal",
-  "data_status": "ok"
+  "data_status": "stale"
  }
 }

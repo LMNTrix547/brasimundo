@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:58:05Z",
+ "generated_at": "2026-12-10T09:51:19Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
@@ -12,8 +12,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -28,8 +28,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -44,8 +44,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -60,8 +60,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -92,8 +92,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -108,8 +108,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -124,25 +124,25 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-09T05:58:05Z"
+   "run_at": "2026-12-10T09:51:19Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-09T05:58:05Z"
+   "run_at": "2026-12-10T09:51:19Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-09T05:58:05Z"
+   "run_at": "2026-12-10T09:51:19Z"
   }
  }
 }
