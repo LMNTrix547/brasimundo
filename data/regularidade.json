@@ -1,7 +1,7 @@
 {
  "status": "aguardando configuração",
  "message": "Falta confirmar o endereço do arquivo mensal de atrasos e cancelamentos da ANAC, as colunas e a janela de pontualidade vigente. Até lá, nenhum percentual é publicado.",
- "retrieved_at": "2026-12-10T09:51:19Z",
+ "retrieved_at": "2026-12-11T10:59:32Z",
  "min_flights": 100,
  "definition_status": "a confirmar",
  "rejected": [],

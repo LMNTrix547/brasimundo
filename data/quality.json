@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-10T09:51:19Z",
+ "generated_at": "2026-12-11T10:59:32Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 763,
+   "observations": 764,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-09",
+   "last_observation": "2026-12-11",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -28,8 +28,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -37,15 +37,15 @@
    "name": "PTAX dólar, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 525,
+   "observations": 526,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-08",
+   "last_observation": "2026-12-10",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -53,15 +53,15 @@
    "name": "PTAX euro, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 525,
+   "observations": 526,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-08",
+   "last_observation": "2026-12-10",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -92,8 +92,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -108,8 +108,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -124,25 +124,25 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "failed",
-   "observation_status": "stale",
+   "collection": "success",
+   "observation_status": "ok",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-10T09:51:19Z"
+   "run_at": "2026-12-11T10:59:32Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-10T09:51:19Z"
+   "run_at": "2026-12-11T10:59:32Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-10T09:51:19Z"
+   "run_at": "2026-12-11T10:59:32Z"
   }
  }
 }
