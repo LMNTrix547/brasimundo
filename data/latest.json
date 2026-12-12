@@ -9,7 +9,7 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "a cada decisão",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "ipca_12m": {
   "name": "IPCA 12 meses (SGS 13522, origem IBGE)",
@@ -21,14 +21,14 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "mensal",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "ptax_usd": {
   "name": "PTAX dólar, venda",
-  "value": 5.7344,
+  "value": 5.7407,
   "unit": "R$",
-  "ref_date": "2026-12-10",
-  "retrieved_at": "2026-12-11T10:59:32Z",
+  "ref_date": "2026-12-11",
+  "retrieved_at": "2026-12-12T11:18:03Z",
   "source": "Banco Central do Brasil",
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
@@ -37,10 +37,10 @@
  },
  "ptax_eur": {
   "name": "PTAX euro, venda",
-  "value": 6.1834,
+  "value": 6.1919,
   "unit": "R$",
-  "ref_date": "2026-12-10",
-  "retrieved_at": "2026-12-11T10:59:32Z",
+  "ref_date": "2026-12-11",
+  "retrieved_at": "2026-12-12T11:18:03Z",
   "source": "Banco Central do Brasil",
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
@@ -57,14 +57,14 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "mensal",
-  "data_status": "ok"
+  "data_status": "stale"
  },
  "focus_ipca_2026": {
   "name": "Focus: IPCA 2026, mediana",
   "value": 5.1822,
   "unit": "%",
   "ref_date": "2026-12-04",
-  "retrieved_at": "2026-12-11T10:59:32Z",
+  "retrieved_at": "2026-12-12T11:18:03Z",
   "source": "Banco Central do Brasil",
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
@@ -76,7 +76,7 @@
   "value": 5.1,
   "unit": "%",
   "ref_date": "2026-10-01",
-  "retrieved_at": "2026-12-11T10:59:32Z",
+  "retrieved_at": "2026-12-12T11:18:03Z",
   "source": "Banco Central do Brasil",
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
@@ -93,6 +93,6 @@
   "license": "Dados abertos (Banco Central do Brasil)",
   "verification_level": "N5",
   "frequency": "mensal",
-  "data_status": "ok"
+  "data_status": "stale"
  }
 }

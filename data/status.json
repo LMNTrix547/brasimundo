@@ -4,96 +4,90 @@
   "focus_ipca_2026": "done"
  },
  "selic_meta": {
-  "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "last_data": "2026-12-11",
-  "age_days": 0,
-  "history_backfill": "skipped"
+  "live_fetch": "failed",
+  "run_at": "2026-12-12T11:18:03Z",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "ipca_12m": {
-  "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "last_data": "2026-10-01",
-  "age_days": 71,
-  "history_backfill": "skipped"
+  "live_fetch": "failed",
+  "run_at": "2026-12-12T11:18:03Z",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "ptax_usd": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "last_data": "2026-12-10",
+  "run_at": "2026-12-12T11:18:03Z",
+  "last_data": "2026-12-11",
   "age_days": 1,
   "history_backfill": "skipped"
  },
  "ptax_eur": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "last_data": "2026-12-10",
+  "run_at": "2026-12-12T11:18:03Z",
+  "last_data": "2026-12-11",
   "age_days": 1,
   "history_backfill": "skipped"
  },
  "desemprego": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "last_data": "2026-10-01",
-  "age_days": 71,
+  "age_days": 72,
   "history_backfill": "skipped"
  },
  "divida_bruta": {
-  "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "last_data": "2026-10-01",
-  "age_days": 71,
-  "history_backfill": "skipped"
+  "live_fetch": "failed",
+  "run_at": "2026-12-12T11:18:03Z",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "focus_ipca_2026": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "last_data": "2026-12-04",
-  "age_days": 7,
+  "age_days": 8,
   "history_backfill": "skipped"
  },
  "balanca_comercial": {
-  "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "last_data": "2026-10-01",
-  "age_days": 71,
-  "history_backfill": "skipped"
+  "live_fetch": "failed",
+  "run_at": "2026-12-12T11:18:03Z",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "estados_desemprego": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "states": 27
  },
  "salarios_uf": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "states": 27
  },
  "indice_pressao": {
   "derived": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "months": 25
  },
  "focus_tabela": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "rows": 9,
   "errors": []
  },
  "credito": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
-  "series": 6,
-  "errors": []
+  "run_at": "2026-12-12T11:18:03Z",
+  "series": 5,
+  "errors": [
+   "cheque_especial (SGS 20741): HTTPError: HTTP Error 503: Service Unavailable"
+  ]
  },
  "indice_credito": {
   "derived": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "months": 98
  },
  "lab_archive": {
   "derived": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "added": {
    "BMPI": 0,
    "CCI": 0
@@ -107,17 +101,17 @@
  },
  "voos_radar": {
   "live_fetch": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "status": "ok"
  },
  "regularidade": {
   "live_fetch": "pending",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "status": "aguardando configuração"
  },
  "quality": {
   "derived": "success",
-  "run_at": "2026-12-11T10:59:32Z",
+  "run_at": "2026-12-12T11:18:03Z",
   "datasets": 11
  }
 }
