@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T01:51:06Z",
+ "generated_at": "2026-12-18T00:51:40Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 767,
+   "observations": 768,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-17",
+   "last_observation": "2026-12-18",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -37,9 +37,9 @@
    "name": "PTAX dólar, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 530,
+   "observations": 531,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-16",
+   "last_observation": "2026-12-17",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -53,9 +53,9 @@
    "name": "PTAX euro, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 530,
+   "observations": 531,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-16",
+   "last_observation": "2026-12-17",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -76,8 +76,8 @@
    "future_rows_removed": 0,
    "duplicates_removed": 0,
    "observation_after_retrieval": false,
-   "collection": "success",
-   "observation_status": "ok",
+   "collection": "failed",
+   "observation_status": "stale",
    "source": "Banco Central do Brasil",
    "license": "Dados abertos (Banco Central do Brasil)"
   },
@@ -131,18 +131,18 @@
   },
   "estados_desemprego": {
    "name": "Desemprego por UF",
-   "collection": "success",
-   "run_at": "2026-12-17T01:51:06Z"
+   "collection": "failed",
+   "run_at": "2026-12-18T00:51:40Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
-   "collection": "success",
-   "run_at": "2026-12-17T01:51:06Z"
+   "collection": "failed",
+   "run_at": "2026-12-18T00:51:40Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-17T01:51:06Z"
+   "run_at": "2026-12-18T00:51:40Z"
   }
  }
 }
