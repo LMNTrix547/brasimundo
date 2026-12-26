@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T01:29:56Z",
+ "generated_at": "2026-12-26T01:27:10Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 772,
+   "observations": 773,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-25",
+   "last_observation": "2026-12-26",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -132,17 +132,17 @@
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-25T01:29:56Z"
+   "run_at": "2026-12-26T01:27:10Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-25T01:29:56Z"
+   "run_at": "2026-12-26T01:27:10Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-25T01:29:56Z"
+   "run_at": "2026-12-26T01:27:10Z"
   }
  }
 }
