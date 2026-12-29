@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-26T01:27:10Z",
+ "retrieved_at": "2026-12-29T03:50:05Z",
  "source": "Banco Central do Brasil, Expectativas de Mercado (Focus)",
  "license": "a confirmar na página de termos do Banco Central",
  "verification_level": "N5",
@@ -7,42 +7,42 @@
   {
    "indicador": "IPCA",
    "referencia": "2026",
-   "data_pesquisa": "2026-12-18",
-   "mediana": 5.2028,
-   "media": 5.1991,
-   "respondentes": 149
+   "data_pesquisa": "2026-12-24",
+   "mediana": 5.2133,
+   "media": 5.1994,
+   "respondentes": 151
   },
   {
    "indicador": "IPCA",
    "referencia": "2027",
-   "data_pesquisa": "2026-12-18",
-   "mediana": 5.3765,
-   "media": 5.3632,
-   "respondentes": 149
+   "data_pesquisa": "2026-12-24",
+   "mediana": 5.3818,
+   "media": 5.372,
+   "respondentes": 151
   },
   {
    "indicador": "IPCA",
    "referencia": "2028",
-   "data_pesquisa": "2026-12-18",
-   "mediana": 4.0728,
-   "media": 4.1328,
-   "respondentes": 133
+   "data_pesquisa": "2026-12-24",
+   "mediana": 4.0952,
+   "media": 4.1355,
+   "respondentes": 136
   },
   {
    "indicador": "PIB Total",
    "referencia": "2026",
-   "data_pesquisa": "2026-12-18",
-   "mediana": 1.6949,
-   "media": 1.6784,
-   "respondentes": 125
+   "data_pesquisa": "2026-12-24",
+   "mediana": 1.6725,
+   "media": 1.6757,
+   "respondentes": 124
   },
   {
    "indicador": "PIB Total",
    "referencia": "2027",
-   "data_pesquisa": "2026-12-18",
+   "data_pesquisa": "2026-12-24",
    "mediana": 0.6,
-   "media": 0.655,
-   "respondentes": 124
+   "media": 0.6487,
+   "respondentes": 123
   },
   {
    "indicador": "Selic",
@@ -55,26 +55,26 @@
   {
    "indicador": "Selic",
    "referencia": "2027",
-   "data_pesquisa": "2026-12-18",
+   "data_pesquisa": "2026-12-24",
    "mediana": 12.75,
-   "media": 12.9245,
+   "media": 12.906,
    "respondentes": 149
   },
   {
    "indicador": "Câmbio",
    "referencia": "2026",
-   "data_pesquisa": "2026-12-18",
-   "mediana": 5.68,
-   "media": 5.6388,
-   "respondentes": 121
+   "data_pesquisa": "2026-12-24",
+   "mediana": 5.675,
+   "media": 5.6345,
+   "respondentes": 120
   },
   {
    "indicador": "Câmbio",
    "referencia": "2027",
-   "data_pesquisa": "2026-12-18",
+   "data_pesquisa": "2026-12-24",
    "mediana": 5.55,
-   "media": 5.5876,
-   "respondentes": 122
+   "media": 5.5838,
+   "respondentes": 121
   }
  ],
  "errors": []
