@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T02:00:25Z",
+ "generated_at": "2026-12-31T01:48:08Z",
  "datasets": {
   "selic_meta": {
    "name": "Selic meta (SGS 432)",
    "unit": "% a.a.",
    "frequency": "a cada decisão",
-   "observations": 774,
+   "observations": 775,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-30",
+   "last_observation": "2026-12-31",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -37,9 +37,9 @@
    "name": "PTAX dólar, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 537,
+   "observations": 538,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-29",
+   "last_observation": "2026-12-30",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -53,9 +53,9 @@
    "name": "PTAX euro, venda",
    "unit": "R$",
    "frequency": "diária",
-   "observations": 537,
+   "observations": 538,
    "first_observation": "2024-10-31",
-   "last_observation": "2026-12-29",
+   "last_observation": "2026-12-30",
    "missing_months": null,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -85,9 +85,9 @@
    "name": "Dívida bruta do governo geral (SGS 13762)",
    "unit": "% do PIB",
    "frequency": "mensal",
-   "observations": 25,
+   "observations": 26,
    "first_observation": "2024-10-01",
-   "last_observation": "2026-10-01",
+   "last_observation": "2026-11-01",
    "missing_months": 0,
    "future_rows_removed": 0,
    "duplicates_removed": 0,
@@ -132,17 +132,17 @@
   "estados_desemprego": {
    "name": "Desemprego por UF",
    "collection": "success",
-   "run_at": "2026-12-30T02:00:25Z"
+   "run_at": "2026-12-31T01:48:08Z"
   },
   "salarios_uf": {
    "name": "Rendimento por UF",
    "collection": "success",
-   "run_at": "2026-12-30T02:00:25Z"
+   "run_at": "2026-12-31T01:48:08Z"
   },
   "indice_pressao": {
    "name": "Índice de pressão macroeconômica",
    "collection": "success",
-   "run_at": "2026-12-30T02:00:25Z"
+   "run_at": "2026-12-31T01:48:08Z"
   }
  }
 }
